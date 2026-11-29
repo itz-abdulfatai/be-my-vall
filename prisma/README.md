@@ -12,7 +12,7 @@
 Update the `DATABASE_URL` in your `.env` file:
 
 ```env
-DATABASE_URL="postgresql://user:password@localhost:5432/bemyval?schema=public"
+prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza181YWFDd25kUGtCZ1o2cnE4bzVzOEwiLCJhcGlfa2V5IjoiMDFLSEMwMkU1Sk05SkVDN0dZOFdOSkJDMDUiLCJ0ZW5hbnRfaWQiOiJlNWUwZmJiZGVkNTVjZDI0OTY4YmVhYzc2MWFiNjljZjVkZjUxNDRjZWM2M2MwOTk3OWEwODA4NzdhNmM5NTJhIiwiaW50ZXJuYWxfc2VjcmV0IjoiOTk5YzYzOTktYjMxZi00ZWEwLTg0OGMtY2QyNTY2OTkwZWQyIn0.GqMUxax206Q_LMkobTBx-SU7n_JprhTPCinc1thMsls"
 ```
 
 ### 2. Apply Migrations
